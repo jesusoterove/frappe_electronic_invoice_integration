@@ -1,0 +1,110 @@
+{
+	"name": "Electronic Invoice Field Mapping",
+	"creation": "2025-10-29 22:14:54.123456",
+	"doctype": "DocType",
+	"editable_grid": 1,
+	"engine": "InnoDB",
+	"field_order": [
+		"section_break_1",
+		"source_field",
+		"target_field",
+		"data_type",
+		"column_break_1",
+		"default_value",
+		"transformation_rule",
+		"required_field",
+		"validation_rule"
+	],
+	"fields": [
+		{
+			"fieldname": "section_break_1",
+			"fieldtype": "Section Break",
+			"label": "Field Mapping"
+		},
+		{
+			"fieldname": "source_field",
+			"fieldtype": "Data",
+			"in_list_view": 1,
+			"label": "Source Field",
+			"reqd": 1
+		},
+		{
+			"fieldname": "target_field",
+			"fieldtype": "Select",
+			"in_list_view": 1,
+			"label": "Target Field",
+			"options": "Invoice Number\nInvoice Date\nVendor Name\nVendor VAT ID\nTotal Amount\nCurrency\nPosting Date\nDue Date\nPayment Terms\nItem Code\nItem Description\nQuantity\nUnit Price\nTotal Amount",
+			"reqd": 1
+		},
+		{
+			"default": "String",
+			"fieldname": "data_type",
+			"fieldtype": "Select",
+			"label": "Data Type",
+			"options": "String\nInteger\nFloat\nDate\nCurrency\nBoolean"
+		},
+		{
+			"fieldname": "column_break_1",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "default_value",
+			"fieldtype": "Data",
+			"label": "Default Value"
+		},
+		{
+			"fieldname": "transformation_rule",
+			"fieldtype": "Text",
+			"label": "Transformation Rule (Python)"
+		},
+		{
+			"default": "0",
+			"fieldname": "required_field",
+			"fieldtype": "Check",
+			"label": "Required Field"
+		},
+		{
+			"fieldname": "validation_rule",
+			"fieldtype": "Text",
+			"label": "Validation Rule (Python)"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2025-10-29 22:14:54.123456",
+	"modified_by": "Administrator",
+	"module": "Buying",
+	"name": "Electronic Invoice Field Mapping",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Purchase Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1,
+	"track_seen": 0,
+	"track_views": 0
+}

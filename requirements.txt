@@ -1,0 +1,28 @@
+# Core dependencies
+frappe>=15.0.0
+requests>=2.25.0
+pandas>=1.3.0
+openpyxl>=3.0.7
+
+# For data processing and validation
+lxml>=4.6.0
+jinja2>=2.11.0
+
+# For AI-powered matching (optional)
+scikit-learn>=1.0.0
+fuzzywuzzy>=0.18.0
+
+# For electronic invoice standards support
+xmltodict>=0.12.0
+defusedxml>=0.7.0
+
+# For enhanced error handling and logging
+python-json-logger>=2.0.0
+
+# For scheduled tasks
+APScheduler>=3.8.0
+
+# Development dependencies (optional)
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.8.0

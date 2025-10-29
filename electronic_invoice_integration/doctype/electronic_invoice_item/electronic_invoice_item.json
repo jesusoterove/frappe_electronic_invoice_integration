@@ -1,0 +1,357 @@
+{
+	"name": "Electronic Invoice Item",
+	"creation": "2025-10-29 22:14:54.123456",
+	"doctype": "DocType",
+	"editable_grid": 1,
+	"engine": "InnoDB",
+	"field_order": [
+		"item_details_section",
+		"item_description",
+		"vendor_item_code",
+		"column_break_1",
+		"item_code",
+		"item_name",
+		"quantity_section",
+		"quantity",
+		"unit_price",
+		"total_amount",
+		"column_break_2",
+		"uom",
+		"conversion_factor",
+		"tax_details",
+		"tax_rate",
+		"tax_amount",
+		"column_break_3",
+		"discount_percent",
+		"discount_amount",
+		"matching_section",
+		"match_status",
+		"matched_item",
+		"match_confidence",
+		"vendor_item_mapping",
+		"vendor_item_number",
+		"item_creation",
+		"create_new_item",
+		"suggested_item_name",
+		"suggested_item_group",
+		"default_uom",
+		"valuation_rate",
+		"selling_price",
+		"buying_price",
+		"column_break_4",
+		"auto_create_price",
+		"suggested_selling_price",
+		"suggested_buying_price",
+		"uom_section",
+		"alternative_uom",
+		"alternative_qty",
+		"alternative_price",
+		"reference_section",
+		"purchase_order_item",
+		"purchase_receipt_item",
+		"warehouse"
+	],
+	"fields": [
+		{
+			"fieldname": "item_details_section",
+			"fieldtype": "Section Break",
+			"label": "Item Details"
+		},
+		{
+			"fieldname": "item_description",
+			"fieldtype": "Data",
+			"label": "Item Description",
+			"reqd": 1
+		},
+		{
+			"fieldname": "vendor_item_code",
+			"fieldtype": "Data",
+			"label": "Vendor Item Code"
+		},
+		{
+			"fieldname": "column_break_1",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "item_code",
+			"fieldtype": "Link",
+			"label": "Item Code",
+			"options": "Item"
+		},
+		{
+			"fieldname": "item_name",
+			"fieldtype": "Data",
+			"label": "Item Name"
+		},
+		{
+			"fieldname": "quantity_section",
+			"fieldtype": "Section Break",
+			"label": "Quantity & Price"
+		},
+		{
+			"default": "0.000",
+			"fieldname": "quantity",
+			"fieldtype": "Float",
+			"label": "Quantity",
+			"reqd": 1
+		},
+		{
+			"default": "0.00",
+			"fieldname": "unit_price",
+			"fieldtype": "Currency",
+			"label": "Unit Price",
+			"reqd": 1
+		},
+		{
+			"default": "0.00",
+			"fieldname": "total_amount",
+			"fieldtype": "Currency",
+			"label": "Total Amount",
+			"reqd": 1
+		},
+		{
+			"fieldname": "column_break_2",
+			"fieldtype": "Column Break"
+		},
+		{
+			"default": "Nos",
+			"fieldname": "uom",
+			"fieldtype": "Link",
+			"label": "UOM",
+			"options": "UOM"
+		},
+		{
+			"default": "1.00",
+			"fieldname": "conversion_factor",
+			"fieldtype": "Float",
+			"label": "Conversion Factor"
+		},
+		{
+			"fieldname": "tax_details",
+			"fieldtype": "Section Break",
+			"label": "Tax Details"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "tax_rate",
+			"fieldtype": "Percent",
+			"label": "Tax Rate (%)"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "tax_amount",
+			"fieldtype": "Currency",
+			"label": "Tax Amount"
+		},
+		{
+			"fieldname": "column_break_3",
+			"fieldtype": "Column Break"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "discount_percent",
+			"fieldtype": "Percent",
+			"label": "Discount %"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "discount_amount",
+			"fieldtype": "Currency",
+			"label": "Discount Amount"
+		},
+		{
+			"fieldname": "matching_section",
+			"fieldtype": "Section Break",
+			"label": "Item Matching"
+		},
+		{
+			"default": "Not Matched",
+			"fieldname": "match_status",
+			"fieldtype": "Select",
+			"label": "Match Status",
+			"options": "Not Matched\nExact Match\nFuzzy Match\nCreate New"
+		},
+		{
+			"fieldname": "matched_item",
+			"fieldtype": "Link",
+			"label": "Matched Item",
+			"options": "Item"
+		},
+		{
+			"fieldname": "match_confidence",
+			"fieldtype": "Percent",
+			"label": "Match Confidence"
+		},
+		{
+			"fieldname": "vendor_item_mapping",
+			"fieldtype": "Section Break",
+			"label": "Vendor Item Mapping"
+		},
+		{
+			"fieldname": "vendor_item_number",
+			"fieldtype": "Data",
+			"label": "Vendor Item Number"
+		},
+		{
+			"fieldname": "item_creation",
+			"fieldtype": "Section Break",
+			"label": "New Item Creation"
+		},
+		{
+			"default": "0",
+			"fieldname": "create_new_item",
+			"fieldtype": "Check",
+			"label": "Create New Item"
+		},
+		{
+			"fieldname": "suggested_item_name",
+			"fieldtype": "Data",
+			"label": "Suggested Item Name"
+		},
+		{
+			"fieldname": "suggested_item_group",
+			"fieldtype": "Link",
+			"label": "Suggested Item Group",
+			"options": "Item Group"
+		},
+		{
+			"default": "Nos",
+			"fieldname": "default_uom",
+			"fieldtype": "Link",
+			"label": "Default UOM",
+			"options": "UOM"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "valuation_rate",
+			"fieldtype": "Currency",
+			"label": "Valuation Rate"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "selling_price",
+			"fieldtype": "Currency",
+			"label": "Selling Price"
+		},
+		{
+			"fieldname": "buying_price",
+			"fieldtype": "Currency",
+			"label": "Buying Price"
+		},
+		{
+			"fieldname": "column_break_4",
+			"fieldtype": "Column Break"
+		},
+		{
+			"default": "0",
+			"fieldname": "auto_create_price",
+			"fieldtype": "Check",
+			"label": "Auto Create Price"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "suggested_selling_price",
+			"fieldtype": "Currency",
+			"label": "Suggested Selling Price"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "suggested_buying_price",
+			"fieldtype": "Currency",
+			"label": "Suggested Buying Price"
+		},
+		{
+			"fieldname": "uom_section",
+			"fieldtype": "Section Break",
+			"label": "Alternative UOM Details"
+		},
+		{
+			"fieldname": "alternative_uom",
+			"fieldtype": "Link",
+			"label": "Alternative UOM",
+			"options": "UOM"
+		},
+		{
+			"default": "0.000",
+			"fieldname": "alternative_qty",
+			"fieldtype": "Float",
+			"label": "Alternative Qty"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "alternative_price",
+			"fieldtype": "Currency",
+			"label": "Alternative Price"
+		},
+		{
+			"fieldname": "reference_section",
+			"fieldtype": "Section Break",
+			"label": "Reference Documents"
+		},
+		{
+			"fieldname": "purchase_order_item",
+			"fieldtype": "Link",
+			"label": "Purchase Order Item",
+			"options": "Purchase Order Item"
+		},
+		{
+			"fieldname": "purchase_receipt_item",
+			"fieldtype": "Link",
+			"label": "Purchase Receipt Item",
+			"options": "Purchase Receipt Item"
+		},
+		{
+			"fieldname": "warehouse",
+			"fieldtype": "Link",
+			"label": "Warehouse",
+			"options": "Warehouse"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2025-10-29 22:14:54.123456",
+	"modified_by": "Administrator",
+	"module": "Buying",
+	"name": "Electronic Invoice Item",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Purchase Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Purchase User",
+			"share": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1,
+	"track_seen": 0,
+	"track_views": 0
+}

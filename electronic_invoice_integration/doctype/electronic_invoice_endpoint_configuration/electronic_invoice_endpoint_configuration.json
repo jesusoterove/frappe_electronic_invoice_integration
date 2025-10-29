@@ -1,0 +1,189 @@
+{
+	"name": "Electronic Invoice Endpoint Configuration",
+	"creation": "2025-10-29 22:14:54.123456",
+	"doctype": "DocType",
+	"editable_grid": 1,
+	"engine": "InnoDB",
+	"field_order": [
+		"configuration_section",
+		"endpoint_name",
+		"endpoint_url",
+		"company",
+		"is_active",
+		"auth_type",
+		"column_break_1",
+		"standard_type",
+		"api_version",
+		"timeout",
+		"retry_attempts",
+		"mapping_section",
+		"field_mappings",
+		"processing_section",
+		"auto_process",
+		"require_approval",
+		"default_price_list",
+		"default_warehouse",
+		"schedule_section",
+		"fetch_schedule"
+	],
+	"fields": [
+		{
+			"fieldname": "configuration_section",
+			"fieldtype": "Section Break",
+			"label": "Configuration"
+		},
+		{
+			"fieldname": "endpoint_name",
+			"fieldtype": "Data",
+			"in_list_view": 1,
+			"label": "Endpoint Name",
+			"reqd": 1,
+			"unique": 1
+		},
+		{
+			"fieldname": "endpoint_url",
+			"fieldtype": "Data",
+			"label": "Endpoint URL",
+			"reqd": 1
+		},
+		{
+			"fieldname": "company",
+			"fieldtype": "Link",
+			"label": "Company",
+			"options": "Company"
+		},
+		{
+			"default": "1",
+			"fieldname": "is_active",
+			"fieldtype": "Check",
+			"in_list_view": 1,
+			"label": "Active"
+		},
+		{
+			"default": "API Key",
+			"fieldname": "auth_type",
+			"fieldtype": "Select",
+			"label": "Authentication Type",
+			"options": "API Key\nOAuth 2.0\nBasic Auth\nCertificate"
+		},
+		{
+			"fieldname": "column_break_1",
+			"fieldtype": "Column Break"
+		},
+		{
+			"default": "PEPPOL BIS 3.0",
+			"fieldname": "standard_type",
+			"fieldtype": "Select",
+			"label": "Electronic Invoice Standard",
+			"options": "PEPPOL BIS 3.0\nPEPPOL BIS 4.0\nUBL 2.1\nEN16931\nXRechnung (Germany)\nFactur-X (France)\nSII (Spain)\nCustom"
+		},
+		{
+			"default": "v1",
+			"fieldname": "api_version",
+			"fieldtype": "Data",
+			"label": "API Version"
+		},
+		{
+			"default": "30",
+			"fieldname": "timeout",
+			"fieldtype": "Int",
+			"label": "Timeout (seconds)"
+		},
+		{
+			"default": "3",
+			"fieldname": "retry_attempts",
+			"fieldtype": "Int",
+			"label": "Retry Attempts"
+		},
+		{
+			"fieldname": "mapping_section",
+			"fieldtype": "Section Break",
+			"label": "Field Mapping Configuration"
+		},
+		{
+			"fieldname": "field_mappings",
+			"fieldtype": "Table",
+			"label": "Field Mappings",
+			"options": "Electronic Invoice Field Mapping"
+		},
+		{
+			"fieldname": "processing_section",
+			"fieldtype": "Section Break",
+			"label": "Processing Configuration"
+		},
+		{
+			"default": "0",
+			"fieldname": "auto_process",
+			"fieldtype": "Check",
+			"label": "Auto Process Invoices"
+		},
+		{
+			"default": "1",
+			"fieldname": "require_approval",
+			"fieldtype": "Check",
+			"label": "Require Manual Approval"
+		},
+		{
+			"fieldname": "default_price_list",
+			"fieldtype": "Link",
+			"label": "Default Price List",
+			"options": "Price List"
+		},
+		{
+			"fieldname": "default_warehouse",
+			"fieldtype": "Link",
+			"label": "Default Warehouse",
+			"options": "Warehouse"
+		},
+		{
+			"fieldname": "schedule_section",
+			"fieldtype": "Section Break",
+			"label": "Schedule"
+		},
+		{
+			"default": "Every 30 minutes",
+			"fieldname": "fetch_schedule",
+			"fieldtype": "Select",
+			"label": "Fetch Schedule",
+			"options": "Every 5 minutes\nEvery 15 minutes\nEvery 30 minutes\nEvery hour\nEvery 4 hours\nManual"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"links": [],
+	"modified": "2025-10-29 22:14:54.123456",
+	"modified_by": "Administrator",
+	"module": "Buying",
+	"name": "Electronic Invoice Endpoint Configuration",
+	"owner": "Administrator",
+		"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Purchase Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [],
+	"track_changes": 1,
+	"track_seen": 0,
+	"track_views": 0
+}

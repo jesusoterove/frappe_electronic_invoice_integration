@@ -1,0 +1,334 @@
+{
+	"name": "Electronic Invoice",
+	"creation": "2025-10-29 22:14:54.123456",
+	"doctype": "DocType",
+	"editable_grid": 1,
+	"engine": "InnoDB",
+	"field_order": [
+		"header_section",
+		"invoice_number",
+		"invoice_date",
+		"vendor_name",
+		"vendor_vat_id",
+		"vendor_details",
+		"invoice_details",
+		"total_amount",
+		"currency",
+		"status",
+		"endpoint_configuration",
+		"column_break_1",
+		"posting_date",
+		"due_date",
+		"payment_terms",
+		"invoice_type",
+		"original_file",
+		"invoice_data",
+		"matching_section",
+		"vendor_match_status",
+		"matched_supplier",
+		"match_confidence",
+		"bulk_processing",
+		"bulk_import_status",
+		"items_section",
+		"items",
+		"processing_section",
+		"processing_log",
+		"error_details",
+		"processed_by",
+		"processed_on",
+		"purchase_invoice"
+	],
+	"fields": [
+		{
+			"fieldname": "header_section",
+			"fieldtype": "Section Break",
+			"label": "Invoice Header"
+		},
+		{
+			"fieldname": "invoice_number",
+			"fieldtype": "Data",
+			"in_list_view": 1,
+			"label": "Invoice Number",
+			"reqd": 1
+		},
+		{
+			"fieldname": "invoice_date",
+			"fieldtype": "Date",
+			"label": "Invoice Date",
+			"reqd": 1
+		},
+		{
+			"fieldname": "vendor_name",
+			"fieldtype": "Data",
+			"label": "Vendor Name",
+			"reqd": 1
+		},
+		{
+			"fieldname": "vendor_vat_id",
+			"fieldtype": "Data",
+			"label": "Vendor VAT ID"
+		},
+		{
+			"collapsible": 1,
+			"fieldname": "vendor_details",
+			"fieldtype": "Section Break",
+			"label": "Vendor Details"
+		},
+		{
+			"fieldname": "vendor_address",
+			"fieldtype": "Data",
+			"label": "Vendor Address"
+		},
+		{
+			"fieldname": "vendor_contact",
+			"fieldtype": "Data",
+			"label": "Vendor Contact"
+		},
+		{
+			"collapsible": 1,
+			"fieldname": "invoice_details",
+			"fieldtype": "Section Break",
+			"label": "Invoice Details"
+		},
+		{
+			"default": "0.00",
+			"fieldname": "total_amount",
+			"fieldtype": "Currency",
+			"label": "Total Amount",
+			"reqd": 1
+		},
+		{
+			"default": "USD",
+			"fieldname": "currency",
+			"fieldtype": "Link",
+			"label": "Currency",
+			"options": "Currency"
+		},
+		{
+			"default": "Pending Review",
+			"fieldname": "status",
+			"fieldtype": "Select",
+			"in_list_view": 1,
+			"label": "Status",
+			"options": "Pending Review\nUnder Review\nApproved\nRejected\nProcessing\nCompleted\nError"
+		},
+		{
+			"fieldname": "endpoint_configuration",
+			"fieldtype": "Link",
+			"label": "Endpoint Configuration",
+			"options": "Electronic Invoice Endpoint Configuration"
+		},
+		{
+			"fieldname": "column_break_1",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "posting_date",
+			"fieldtype": "Date",
+			"label": "Posting Date"
+		},
+		{
+			"fieldname": "due_date",
+			"fieldtype": "Date",
+			"label": "Due Date"
+		},
+		{
+			"fieldname": "payment_terms",
+			"fieldtype": "Data",
+			"label": "Payment Terms"
+		},
+		{
+			"default": "Standard",
+			"fieldname": "invoice_type",
+			"fieldtype": "Select",
+			"label": "Invoice Type",
+			"options": "Standard\nCredit Note\nDebit Note\nSelf-billing Invoice"
+		},
+		{
+			"fieldname": "original_file",
+			"fieldtype": "Attach",
+			"label": "Original File"
+		},
+		{
+			"fieldname": "invoice_data",
+			"fieldtype": "Text",
+			"label": "Raw Invoice Data",
+			"options": "JSON"
+		},
+		{
+			"fieldname": "matching_section",
+			"fieldtype": "Section Break",
+			"label": "Matching & Import"
+		},
+		{
+			"default": "Not Matched",
+			"fieldname": "vendor_match_status",
+			"fieldtype": "Select",
+			"label": "Vendor Match Status",
+			"options": "Not Matched\nMatched\nConflict\nCreate New"
+		},
+		{
+			"fieldname": "matched_supplier",
+			"fieldtype": "Link",
+			"label": "Matched Supplier",
+			"options": "Supplier"
+		},
+		{
+			"fieldname": "match_confidence",
+			"fieldtype": "Percent",
+			"label": "Match Confidence"
+		},
+		{
+			"fieldname": "bulk_processing",
+			"fieldtype": "Check",
+			"label": "Bulk Processing"
+		},
+		{
+			"default": "Not Started",
+			"fieldname": "bulk_import_status",
+			"fieldtype": "Select",
+			"label": "Bulk Import Status",
+			"options": "Not Started\nIn Progress\nCompleted\nFailed"
+		},
+		{
+			"fieldname": "items_section",
+			"fieldtype": "Section Break",
+			"label": "Invoice Items"
+		},
+		{
+			"fieldname": "items",
+			"fieldtype": "Table",
+			"label": "Items",
+			"options": "Electronic Invoice Item"
+		},
+		{
+			"fieldname": "processing_section",
+			"fieldtype": "Section Break",
+			"label": "Processing Details"
+		},
+		{
+			"fieldname": "processing_log",
+			"fieldtype": "Text",
+			"label": "Processing Log"
+		},
+		{
+			"fieldname": "error_details",
+			"fieldtype": "Text",
+			"label": "Error Details"
+		},
+		{
+			"fieldname": "processed_by",
+			"fieldtype": "Link",
+			"label": "Processed By",
+			"options": "User"
+		},
+		{
+			"fieldname": "processed_on",
+			"fieldtype": "Datetime",
+			"label": "Processed On"
+		},
+		{
+			"fieldname": "purchase_invoice",
+			"fieldtype": "Link",
+			"label": "Purchase Invoice",
+			"options": "Purchase Invoice"
+		}
+	],
+	"index_web_pages_for_search": 1,
+	"is_submittable": 1,
+	"links": [],
+	"modified": "2025-10-29 22:14:54.123456",
+	"modified_by": "Administrator",
+	"module": "Buying",
+	"name": "Electronic Invoice",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Purchase Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Purchase User",
+			"share": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": [
+		{
+			"allow_edit": 1,
+			"creation": "Pending Review",
+			"docstatus": 0,
+			"doctype": "DocType",
+			"docstatus_value": 0,
+			"fieldname": "status",
+			"label": "Pending Review",
+			"name": "Pending Review",
+			"style": "Blue",
+			"tag": "Pending"
+		},
+		{
+			"allow_edit": 1,
+			"creation": "Under Review",
+			"docstatus": 0,
+			"doctype": "DocType",
+			"docstatus_value": 0,
+			"fieldname": "status",
+			"label": "Under Review",
+			"name": "Under Review",
+			"style": "Orange",
+			"tag": "Pending"
+		},
+		{
+			"allow_edit": 1,
+			"creation": "Approved",
+			"docstatus": 1,
+			"doctype": "DocType",
+			"docstatus_value": 1,
+			"fieldname": "status",
+			"label": "Approved",
+			"name": "Approved",
+			"style": "Green",
+			"tag": "Success"
+		},
+		{
+			"allow_edit": 0,
+			"creation": "Rejected",
+			"docstatus": 1,
+			"doctype": "DocType",
+			"docstatus_value": 1,
+			"fieldname": "status",
+			"label": "Rejected",
+			"name": "Rejected",
+			"style": "Red",
+			"tag": "Danger"
+		}
+	],
+	"track_changes": 1,
+	"track_seen": 1,
+	"track_views": 0
+}
